@@ -58,9 +58,3 @@ Tüm desen fonksiyonları aynı parametreleri alır ve `resim[y][x] = (r, g, b)`
 2. Desen fonksiyonu iç içe iki döngüyle her pikseli gezer(2 Boyutlu matris olarak çizildiği için).
 3. Piksel desen koşulunu sağlıyorsa `renk1`, sağlamıyorsa `renk2` yazılır.
 4. Elde edilen matris `P3`, `genislik yukseklik`, `255` başlığıyla dosyaya yazılır.
-
-**Desen koşulları:**
-
-- **Baklava / Üçgen:** Resim 16x16 bloğa bölünür (`blok_x`, `blok_y`), koşullar blok numaralarıyla kontrol edilir. Böylece desen boyutla birlikte ölçeklenir.
-- **Daire:** `(x + 0.5 - merkez_x)**2 + (y + 0.5 - merkez_y)**2 <= yaricap**2)`
-- **Gradyan:** `oran = (x**2 + y**2) / (genislik**2 + yukseklik**2)`, renk = `renk1 - (renk1 - renk2) * oran`
