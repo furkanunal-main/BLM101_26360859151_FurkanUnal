@@ -1,2 +1,2 @@
-# BLM101_26360859151_Furkan-nal
+# BLM101_26360859151_FurkanUnal
 Bilgisayar Mühendisliği Giriş Projesi
