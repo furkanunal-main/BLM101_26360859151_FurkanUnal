@@ -10,7 +10,7 @@ Soyad:Ünal
 Proje Konusu:Python ile PPM Formatında Görsel Üretici (Pixel Art Generator)
 
 ## 2-Kurulum ve Çalıştırma 🔧
-Gereksinimler: Python 3(Ek kütüphaneye gerekmez) ve `.ppm` uzantılı dosyaları görüntülemek için bir program.
+Gereksinimler: Python 3(Ek kütüphane gerekmez) ve `.ppm` uzantılı dosyaları görüntülemek için bir program.
 
 Komut satırından `python proje.py` şeklinde çalıştırılabilir.
 
