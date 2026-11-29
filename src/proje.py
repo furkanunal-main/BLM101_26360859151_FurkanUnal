@@ -97,9 +97,9 @@ while secim not in range(1,5):
         secim = int(input("Seçiminiz (1-4): "))
     except ValueError:
         secim = 0
-    if secim not in (1, 2, 3, 4):
+    if secim not in range(1,5):
         print("Geçersiz seçim, 1-4 arasında bir sayı giriniz.")
-print("Genişlik")
+print("Genişlik")6
 genislik = boyut_sinirlandirma()
 print("Yükseklik")
 yukseklik = boyut_sinirlandirma()
