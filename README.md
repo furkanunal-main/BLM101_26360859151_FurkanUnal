@@ -47,9 +47,9 @@ Tüm desen fonksiyonları aynı parametreleri alır ve `resim[y][x] = (r, g, b)`
 | `renk_ayarla()` | 1. ve 2.Renkleri almak için kullanılır renkleri tuple olarak ister(RGB: (0-255 0-255 0-255)) |
 | `boyut_sinirlandirma()` | Genişlik ve Yükseklik değerlerini almak için kullanılır (minimum 1x1)|
 | `baklava()` | Baklava deseni üretir eğer genişlik ve yükseklik değeri farklı ise minimuma göre desen üretilir|
-| `ucgen()` | İçi dolu üçgen üretir eğer genişlik ve yükseklik değeri farklı ise minimuma göre desen üretilir|
-| `gradyan()` | İki renk arasında geçiş üretir(çaprazlama) |
-| `daire()` | İçi dolu daire üretir eğer genişlik ve yükseklik değeri farklı ise minimuma göre desen üretilir|
+| `ucgen()` | İçi dolu üçgen deseni üretir eğer genişlik ve yükseklik değeri farklı ise minimuma göre desen üretilir|
+| `gradyan()` | İki renk arasında geçiş deseni üretir(çaprazlama) |
+| `daire()` | İçi dolu daire deseni üretir eğer genişlik ve yükseklik değeri farklı ise minimuma göre desen üretilir|
 | `ppm_dosya_yaz()` | 2 Boyutlu desen matrisini P3 biçiminde `.ppm` dosyasına yazar |
 
 ### Kodun Genel Çalışma Şekli
